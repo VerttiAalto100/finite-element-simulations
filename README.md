@@ -5,8 +5,6 @@ Finite element examples for computational physics implemented in Python using **
 
 Implementations of FEM problems for different physics domains. The examples are not optimized in any way, but they are light enough to run on a laptop.
 
-**email:** vertti.aalto@gmail.com
-
 ---
 
 ## Repository Structure
